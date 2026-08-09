@@ -1,0 +1,112 @@
+
+{
+  "notices": [
+    {
+      "id": "notice-1",
+      "title": "Annual Sports Day",
+      "date": "2024-08-15",
+      "messages": [
+        {
+          "id": "msg-1-1",
+          "text": "The Annual Sports Day will be held on 15th August 2024. All students are invited to participate in various events including track and field, cricket, and basketball.",
+          "timestamp": "2024-08-15T09:00:00Z",
+          "author": "Sports Committee"
+        },
+        {
+          "id": "msg-1-2",
+          "text": "Registration deadline for events is approaching! Please register your name with the sports committee by 10th August to secure your spot.",
+          "timestamp": "2024-08-08T14:30:00Z",
+          "author": "Sports Committee"
+        }
+      ]
+    },
+    {
+      "id": "notice-2",
+      "title": "Science Exhibition 'Innovate 2024'",
+      "date": "2024-09-01",
+      "messages": [
+        {
+          "id": "msg-2-1",
+          "text": "A Science Exhibition is being organized on 1st September 2024. Students are encouraged to present their innovative projects. The theme for this year is 'Sustainable Technology'. Top 3 projects will receive cash prizes and an opportunity to be featured in the college magazine.",
+          "timestamp": "2024-08-20T11:00:00Z",
+          "author": "Science Club"
+        }
+      ]
+    },
+    {
+      "id": "notice-3",
+      "title": "Guest Lecture on Artificial Intelligence",
+      "date": "2024-09-10",
+      "messages": [
+        {
+          "id": "msg-3-1",
+          "text": "We are pleased to announce a guest lecture by Dr. Evelyn Reed on 'The Future of Artificial Intelligence'. The lecture will be held in the main auditorium on 10th September 2024, from 2 PM to 4 PM. All students and faculty are invited.",
+          "timestamp": "2024-09-01T16:00:00Z",
+          "author": "Dept. of Computer Science"
+        }
+      ]
+    }
+  ],
+  "circulars": [
+    {
+      "id": "circular-1",
+      "title": "Fee Payment Reminder for Fall Semester",
+      "date": "2024-07-30",
+      "messages": [
+        {
+          "id": "msg-c1-1",
+          "text": "This is a final reminder to all students that the last date for fee payment for the upcoming semester is 10th August 2024. A late fee of $50 will be applicable after the due date. Payments can be made online through the student portal.",
+          "timestamp": "2024-07-30T10:00:00Z",
+          "author": "Accounts Office"
+        }
+      ]
+    },
+    {
+      "id": "circular-2",
+      "title": "Library Book Return and Renewal Policy",
+      "date": "2024-08-05",
+      "messages": [
+        {
+          "id": "msg-c2-1",
+          "text": "All students are requested to return their library books by 20th August 2024 to avoid fines. You can renew books online twice before needing to present them physically at the library counter. A fine of $1 per day will be charged for overdue books.",
+          "timestamp": "2024-08-05T12:00:00Z",
+          "author": "Library Admin"
+        }
+      ]
+    }
+  ],
+  "scholarships": [
+    {
+      "id": "scholarship-1",
+      "title": "Merit Scholarship Program 2024",
+      "date": "2024-08-10",
+      "messages": [
+        {
+          "id": "msg-s1-1",
+          "text": "Applications are open for the Merit Scholarship 2024 for students with excellent academic records (GPA > 3.8). The scholarship covers full tuition for one academic year. The last date to apply is 31st August 2024.",
+          "timestamp": "2024-08-10T11:00:00Z",
+          "author": "Admin Office"
+        },
+        {
+          "id": "msg-s1-2",
+          "text": "Reminder: The deadline for the Merit Scholarship application is in 5 days. Please visit the admin office for the application form and details.",
+          "timestamp": "2024-08-26T15:00:00Z",
+          "author": "Admin Office"
+        }
+      ]
+    },
+    {
+      "id": "scholarship-2",
+      "title": "Need-Based Financial Aid Program",
+      "date": "2024-08-12",
+      "messages": [
+        {
+          "id": "msg-s2-1",
+          "text": "Students in need of financial assistance can apply for our Financial Aid program. This aid can help cover tuition, accommodation, and book expenses. The applications will be accepted until 15th September 2024. For more information, contact the student welfare office with the necessary income documents.",
+          "timestamp": "2024-08-12T09:30:00Z",
+          "author": "Student Welfare Office"
+        }
+      ]
+    }
+  ]
+}
